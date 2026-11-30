@@ -2,7 +2,7 @@
 Port of VMAN_Proba (Virtual Pascal) to FPC
 
 # Compilation
-Compile (fpc 3.2.2) as fpc -Fuunits -Iinc VMAN_proba
+Compile (fpc 3.2.2) as fpc -Fuunits -Iinc VMAN_proba.  
 A makeme.cmd script is provided in the src directory
 
 # Description
